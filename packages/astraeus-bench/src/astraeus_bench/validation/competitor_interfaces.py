@@ -1,5 +1,5 @@
 """
-ASTRAEUS 2.0 Competitor Interfaces and Baseline Contracts (WS-B).
+Astraeus Competitor Interfaces and Baseline Contracts (WS-B).
 Establishes standardized benchmark inputs, execution contracts, and comparative evaluation interfaces
 against external comparator systems across all five scientific comparison groups.
 """

@@ -1,5 +1,5 @@
 """
-ASTRAEUS 2.0 AI Governance and Cybersecurity Assurance Verifier (WS-E & WS-F).
+Astraeus AI Governance and Cybersecurity Assurance Verifier (WS-E & WS-F).
 Enforces NIST AI RMF (GOVERN, MAP, MEASURE, MANAGE), ISO/IEC 42001, and ISO/IEC 23894 controls.
 Verifies the two non-negotiable governance requirements and tests cybersecurity defenses against prompt injection and data poisoning.
 """

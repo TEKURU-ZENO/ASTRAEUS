@@ -1,5 +1,5 @@
 """
-ASTRAEUS 2.0 Comparative Benchmark Scorecard Engine (WS-B & WS-C).
+Astraeus Comparative Benchmark Scorecard Engine (WS-B & WS-C).
 Evaluates systems across all 10 mandated scientific dimensions with paired statistical tests,
 Benjamini-Hochberg FDR multiplicity corrections, effect sizes, and non-compensatory superiority criteria.
 """
